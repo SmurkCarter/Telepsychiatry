@@ -1,0 +1,9 @@
+Django==5.0
+djangorestframework==3.15
+channels==4.0           # For WebSocket (chat & video signaling)
+django-allauth==0.63    # User authentication
+psycopg2-binary==2.9    # PostgreSQL connector
+celery==5.3             # Background tasks (reminders, notifications)
+redis==5.0              # For Celery & WebSockets
+webrtcvad==2.0          # (Optional) WebRTC voice activity detection
+gunicorn==21.2          # For production deployment

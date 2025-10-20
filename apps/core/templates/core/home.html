@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Telepsychiatry Portal</title>
+</head>
+<body>
+    <h1>Welcome to Kisii University Telepsychiatry Portal</h1>
+    <p>This system supports online mental health consultations.</p>
+
+    {% if user.is_authenticated %}
+        <p>Hello, {{ user.username }}! <a href="{% url 'logout' %}">Logout</a></p>
+    {% else %}
+        <p><a href="{% url 'login' %}">Login</a> | <a href="{% url 'register' %}">Register</a></p>
+    {% endif %}
+</body>
+</html>
